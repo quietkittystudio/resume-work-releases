@@ -1,17 +1,17 @@
-version: 26.10.42952
+version: 26.12.3210
 files:
-  - url: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.10.0/resume-work_26.10.42952_x64.zip
-    sha512: 2Dh9shodc7hOk42ilarXOD1C7UkchJULBbvYY7UvqM9+sJbFoN/bZf1FeryqZ8pc9gnZjDB06Ytr5+IOCJ6LNQ==
-    size: 216607369
-  - url: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.10.0/resume-work_26.10.42952_x64.dmg
-    sha512: GaO0HmQlMiDjMA4AmFlNDd94INnAwrxBWPy8sMzIZPQMQM8YPeha4MkFEWo6f9c3Fy06cDNXremavm0uflFH+A==
-    size: 225437972
-  - url: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.10.0/resume-work_26.10.42952_arm64.zip
-    sha512: KEozt2qear5PVUYO1KQUStL1Hb5ByMab6ZP6+Ni3N+wKbe7rIDCw2n9QvHqxaYRAxW4hhM7nrA5llTvtI5wLiw==
-    size: 211515096
-  - url: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.10.0/resume-work_26.10.42952_arm64.dmg
-    sha512: mnq3uUXFrgKEosKKZfq9wOodfmSTDmMB4/EuzVCpnQHeNHxESqeIAIeXuElsIux6SrKnStkbdIuymEWztAKJEQ==
-    size: 220399651
-path: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.10.0/resume-work_26.10.42952_x64.zip
-sha512: 2Dh9shodc7hOk42ilarXOD1C7UkchJULBbvYY7UvqM9+sJbFoN/bZf1FeryqZ8pc9gnZjDB06Ytr5+IOCJ6LNQ==
-releaseDate: "2026-10-30T19:58:24.173Z"
+  - url: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.12.0/resume-work_26.12.3210_x64.zip
+    sha512: 59wlho2yCASUGzrkD4Lf1RNXZqP70POZ8ni0IVavq0UVzW5IRJsnrmMyhd0APTRT5tvR2p0PnqvwI/ANi9vovw==
+    size: 139525982
+  - url: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.12.0/resume-work_26.12.3210_x64.dmg
+    sha512: GiOgHPDdgnWBq9kP9kw95OsxtHS1MYGgPmXvXh2GPMOQyoFkDWlcw74g7Oo9RCEBMCT2gWMK3nDe1qeF0+X1ng==
+    size: 144281256
+  - url: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.12.0/resume-work_26.12.3210_arm64.zip
+    sha512: 2bTTOjFIbKFU4qDk74vt9IhijkNfLY1NIfjtGsKaqAVyw6HSr+XFlEI3GpJvAZ4a62eW0A0GUb2LXDD8NbKkkQ==
+    size: 132057198
+  - url: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.12.0/resume-work_26.12.3210_arm64.dmg
+    sha512: jQJfz/TlxltP8vvsQHaElAjx3y1Y99jxBALr+vhBRGwTrlbaBS+BGow6FYcbEBAuIdWS7evEvt5RINoROkXJQQ==
+    size: 136823544
+path: https://github.com/quietkittystudio/resume-work-releases/releases/download/v26.12.0/resume-work_26.12.3210_x64.zip
+sha512: 59wlho2yCASUGzrkD4Lf1RNXZqP70POZ8ni0IVavq0UVzW5IRJsnrmMyhd0APTRT5tvR2p0PnqvwI/ANi9vovw==
+releaseDate: "2026-12-03T05:35:14.461Z"
